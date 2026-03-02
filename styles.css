@@ -1,0 +1,250 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4efe6; /* crema */
+    padding: 60px 0;
+    transition: 0.3s ease;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+.container {
+    width: 95%;
+    max-width: 950px;
+    margin: 0 auto;
+    background-color: #fffdf8;
+    padding: 50px;
+    border-radius: 10px;
+    border-top: 12px solid #6b0f1a; /* corinto */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   TITULO
+========================= */
+h1 {
+    text-align: center;
+    color: #6b0f1a;
+    margin-bottom: 40px;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #6b0f1a;
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #d9cfc2;
+    padding-bottom: 6px;
+}
+
+/* =========================
+   LABELS
+========================= */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #4a3f35;
+}
+
+/* =========================
+   INPUTS
+========================= */
+input,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #d9cfc2;
+    background-color: #fffdf8;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #6b0f1a;
+    box-shadow: 0 0 0 2px rgba(107, 15, 26, 0.15);
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+    border: none;
+}
+
+/* =========================
+   BOTÓN VISTA PREVIA
+========================= */
+#previewBtn {
+    background-color: #f5efe0; /* crema */
+    color: #6b0f1a; /* texto corinto */
+    border: 2px solid #6b0f1a;
+}
+
+#previewBtn:hover {
+    background-color: #e8e0cf;
+}
+
+/* =========================
+   BOTÓN GENERAR PDF
+========================= */
+button[type="submit"] {
+    background-color: #6b0f1a; /* corinto */
+    color: #fffdf8;
+}
+
+button[type="submit"]:hover {
+    background-color: #4e0b13;
+}
+
+/* =========================
+   MODO OSCURO
+========================= */
+body.dark-mode {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .container {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode label {
+    color: #f5efe0;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #333;
+    color: #f5efe0;
+    border: 1px solid #555;
+}
+
+body.dark-mode #previewBtn {
+    background-color: #333;
+    color: #f5efe0;
+    border: 1px solid #f5efe0;
+}
+
+body.dark-mode button[type="submit"] {
+    background-color: #8a1c2b;
+}
+
+/* =========================
+   PREVIEW CV
+========================= */
+.preview-container {
+    width: 900px;
+    max-width: 95%;
+    margin: 50px auto;
+    background-color: #f5efe0; /* crema */
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.preview-header {
+    height: 70px;
+    background-color: #6b0f1a; /* corinto */
+}
+
+.preview-content {
+    padding: 40px;
+    color: #000;
+}
+
+.preview-content h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.preview-content h3 {
+    margin-top: 5px;
+    font-weight: normal;
+    color: #333;
+}
+
+.preview-content h2 {
+    margin-top: 25px;
+    font-size: 18px;
+    border-bottom: 2px solid #6b0f1a;
+    padding-bottom: 5px;
+}
+
+.preview-content p {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+
+    .preview-content {
+        padding: 25px;
+    }
+}
+/* =========================
+   BOTÓN MODO OSCURO MINIMALISTA
+========================= */
+#darkModeToggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    padding: 0;              /* elimina padding grande */
+    margin: 0;               /* elimina margin heredado */
+    border-radius: 8px;
+
+    background-color: #6b0f1a;
+    color: white;
+
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+#darkModeToggle:hover {
+    transform: scale(1.08);
+}
